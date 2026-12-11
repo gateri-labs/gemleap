@@ -1,0 +1,17 @@
+# One character per colour. "." is transparent and "#" is font ink (white, tinted by the UI theme).
+k 1b1a26 ink
+v 3d2c45 plum
+r a8344a berry
+o e0703c ember
+y f5c45e sun
+c fbf2d6 cream
+e 6e4430 earth
+u b07a4a clay
+g 3f8f4a leaf
+l 8fcf5a lime
+t 2a5a5c pine
+b 3a6fb0 river
+s 7cc4e8 sky
+a c9eaf2 mist
+m 6b6f8a slate
+p c55fa8 orchid

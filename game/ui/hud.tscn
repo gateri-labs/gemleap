@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/ui/hud.gd" id="1_hud"]
+[ext_resource type="Texture2D" path="res://art/gem.png" id="2_gem"]
+
+[sub_resource type="AtlasTexture" id="gem_icon"]
+atlas = ExtResource("2_gem")
+region = Rect2(3, 3, 10, 10)
+
+[node name="Hud" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="Bar" type="MarginContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 16.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 6
+
+[node name="Row" type="HBoxContainer" parent="Bar"]
+layout_mode = 2
+
+[node name="GemIcon" type="TextureRect" parent="Bar/Row"]
+layout_mode = 2
+texture = SubResource("gem_icon")
+stretch_mode = 3
+
+[node name="Gems" type="Label" parent="Bar/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "0/0"
+
+[node name="Title" type="Label" parent="Bar/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "LEVEL"
+horizontal_alignment = 1
+
+[node name="Time" type="Label" parent="Bar/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "0:00.00"

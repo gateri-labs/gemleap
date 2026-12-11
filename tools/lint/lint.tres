@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GateriLintConfig" format=3]
+
+[ext_resource type="Script" path="res://addons/gateri_lint/config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+project_root = "res://"
+source_dirs = PackedStringArray("game", "tests", "tools")
+exclude_dirs = PackedStringArray("tmp", ".godot")
+gameplay_dirs = PackedStringArray("game")
+state_resource_paths = PackedStringArray()
+launch_globs = PackedStringArray("*.sh", "tools/*.sh", "tests/*.sh")
+ratchet_dirs = PackedStringArray("game", "tests", "tools")
+ratchet_baseline_path = "tools/lint/baseline.json"
+line_cap = 600
+disabled_rules = PackedStringArray()
+allow = {}

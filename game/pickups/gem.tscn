@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/pickups/gem.gd" id="1_gem"]
+[ext_resource type="SpriteFrames" path="res://game/pickups/gem_frames.tres" id="2_frames"]
+[ext_resource type="Texture2D" path="res://art/dust.png" id="3_dust"]
+
+[sub_resource type="CircleShape2D" id="gem_shape"]
+radius = 5.0
+
+[sub_resource type="Gradient" id="burst_fade"]
+colors = PackedColorArray(0.984, 0.949, 0.839, 1, 0.773, 0.373, 0.659, 0)
+
+[node name="Gem" type="Area2D"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_gem")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+shape = SubResource("gem_shape")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_frames")
+animation = &"shine"
+autoplay = "shine"
+
+[node name="Burst" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 10
+lifetime = 0.35
+one_shot = true
+explosiveness = 1.0
+texture = ExtResource("3_dust")
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 30.0
+initial_velocity_max = 50.0
+scale_amount_min = 0.25
+scale_amount_max = 0.5
+color_ramp = SubResource("burst_fade")

@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://d3n6qat2owl86"
+path="res://.godot/imported/font.png-4dfb8e810ddefdf53060c6580a073cbf.fontdata"
+
+[deps]
+
+source_file="res://art/font.png"
+dest_files=["res://.godot/imported/font.png-4dfb8e810ddefdf53060c6580a073cbf.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("32-90", "97-122")
+kerning_pairs=PackedStringArray()
+columns=17
+rows=5
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=0
+descent=0
+fallbacks=[]
+compress=true
+scaling_mode=1

@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/enemy/slime.gd" id="1_slime"]
+[ext_resource type="SpriteFrames" path="res://game/enemy/slime_frames.tres" id="2_frames"]
+
+[sub_resource type="RectangleShape2D" id="slime_shape"]
+size = Vector2(12, 7)
+
+[node name="Slime" type="CharacterBody2D"]
+collision_layer = 4
+floor_snap_length = 2.0
+script = ExtResource("1_slime")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(0, -3.5)
+shape = SubResource("slime_shape")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_frames")
+animation = &"walk"
+autoplay = "walk"
+offset = Vector2(0, -8)
+
+[node name="LedgeProbe" type="RayCast2D" parent="."]
+editor_description = "Moved to the walking side and updated by hand each tick; the slime turns where it finds no floor."
+position = Vector2(-7, -2)
+enabled = false
+target_position = Vector2(0, 6)

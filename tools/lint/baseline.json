@@ -1,0 +1,140 @@
+{
+	"files": {
+		"game/camera/level_camera.gd": {
+			"lines": 42,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/checkpoint/checkpoint.gd": {
+			"lines": 30,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/enemy/slime.gd": {
+			"lines": 105,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/goal/goal.gd": {
+			"lines": 3,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/hazards/hazard.gd": {
+			"lines": 3,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/input/player_intent.gd": {
+			"lines": 56,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/level/body_restore.gd": {
+			"lines": 24,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/level/level.gd": {
+			"lines": 181,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/level/level_catalog.gd": {
+			"lines": 5,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/level/terrain_body.gd": {
+			"lines": 89,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/main/main.gd": {
+			"lines": 90,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/pickups/gem.gd": {
+			"lines": 23,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/player/player.gd": {
+			"lines": 159,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/player/player_tuning.gd": {
+			"lines": 33,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/player/player_visual.gd": {
+			"lines": 65,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/ui/complete_card.gd": {
+			"lines": 27,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/ui/hud.gd": {
+			"lines": 22,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/ui/pause_menu.gd": {
+			"lines": 20,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"game/ui/title_screen.gd": {
+			"lines": 21,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"tests/route_bot.gd": {
+			"lines": 54,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"tests/routes.gd": {
+			"lines": 11,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"tests/run.gd": {
+			"lines": 250,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"tests/tape_driver.gd": {
+			"lines": 43,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"tools/art/legacy/generate_art.gd": {
+			"lines": 323,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"tools/build/build_levels.gd": {
+			"lines": 146,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"tools/art/legacy/build_resources.gd": {
+			"lines": 115,
+			"private_reaches": 0,
+			"untyped": 0
+		},
+		"tools/capture/capture.gd": {
+			"lines": 50,
+			"private_reaches": 0,
+			"untyped": 0
+		}
+	},
+	"version": 1
+}

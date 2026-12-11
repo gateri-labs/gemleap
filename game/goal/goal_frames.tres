@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b4qlvq2ccxvvf"]
+
+[ext_resource type="Texture2D" uid="uid://cec1l1e7ajtq" path="res://art/goal.png" id="1_qjpcp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m7hsx"]
+atlas = ExtResource("1_qjpcp")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q05t2"]
+atlas = ExtResource("1_qjpcp")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x5ixo"]
+atlas = ExtResource("1_qjpcp")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kh8ck"]
+atlas = ExtResource("1_qjpcp")
+region = Rect2(96, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m7hsx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q05t2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x5ixo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kh8ck")
+}],
+"loop": 1,
+"name": &"spin",
+"speed": 8.0
+}]

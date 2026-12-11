@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="SoundBank" format=3]
+
+[ext_resource type="Script" path="res://game/audio/sound_bank.gd" id="1_k237f"]
+[ext_resource type="AudioStream" path="res://audio/sfx/checkpoint.wav" id="2_a3wu2"]
+[ext_resource type="AudioStream" path="res://audio/sfx/gem.wav" id="3_mgtbv"]
+[ext_resource type="AudioStream" path="res://audio/sfx/goal.wav" id="4_j48r3"]
+[ext_resource type="AudioStream" path="res://audio/sfx/hurt.wav" id="5_0bhhj"]
+[ext_resource type="AudioStream" path="res://audio/sfx/jump.wav" id="6_npjfo"]
+[ext_resource type="AudioStream" path="res://audio/sfx/land.wav" id="7_bm44i"]
+[ext_resource type="AudioStream" path="res://audio/sfx/menu_move.wav" id="8_kedhl"]
+[ext_resource type="AudioStream" path="res://audio/sfx/menu_select.wav" id="9_jxhb8"]
+[ext_resource type="AudioStream" path="res://audio/sfx/stomp.wav" id="10_0df5a"]
+
+[resource]
+script = ExtResource("1_k237f")
+sounds = Dictionary[StringName, AudioStream]({
+&"checkpoint": ExtResource("2_a3wu2"),
+&"gem": ExtResource("3_mgtbv"),
+&"goal": ExtResource("4_j48r3"),
+&"hurt": ExtResource("5_0bhhj"),
+&"jump": ExtResource("6_npjfo"),
+&"land": ExtResource("7_bm44i"),
+&"menu_move": ExtResource("8_kedhl"),
+&"menu_select": ExtResource("9_jxhb8"),
+&"stomp": ExtResource("10_0df5a")
+})

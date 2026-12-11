@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LevelCatalog" format=3]
+
+[ext_resource type="Script" path="res://game/level/level_catalog.gd" id="1_catalog"]
+[ext_resource type="PackedScene" path="res://game/levels/level_1.tscn" id="2_l1"]
+[ext_resource type="PackedScene" path="res://game/levels/level_2.tscn" id="3_l2"]
+[ext_resource type="PackedScene" path="res://game/levels/level_3.tscn" id="4_l3"]
+
+[resource]
+script = ExtResource("1_catalog")
+levels = Array[PackedScene]([ExtResource("2_l1"), ExtResource("3_l2"), ExtResource("4_l3")])

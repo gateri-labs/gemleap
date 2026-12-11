@@ -1,0 +1,82 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/ui/complete_card.gd" id="1_card"]
+
+[node name="Complete" type="CanvasLayer"]
+layer = 5
+script = ExtResource("1_card")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.106, 0.102, 0.149, 0.5)
+
+[node name="Panel" type="PanelContainer" parent="Dim"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Lines" type="VBoxContainer" parent="Dim/Panel"]
+layout_mode = 2
+
+[node name="Heading" type="Label" parent="Dim/Panel/Lines"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.961, 0.769, 0.369, 1)
+text = "LEVEL CLEAR"
+horizontal_alignment = 1
+
+[node name="LevelName" type="Label" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Time" type="Label" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Gems" type="Label" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Deaths" type="Label" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Jumps" type="Label" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Best" type="Label" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.961, 0.769, 0.369, 1)
+horizontal_alignment = 1
+
+[node name="Next" type="Button" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "NEXT LEVEL"
+
+[node name="Retry" type="Button" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "RETRY"
+
+[node name="ToTitle" type="Button" parent="Dim/Panel/Lines"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "TITLE"

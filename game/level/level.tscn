@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/level/level.gd" id="1_level"]
+[ext_resource type="PackedScene" path="res://game/level/background.tscn" id="2_bg"]
+[ext_resource type="TileSet" path="res://game/level/tileset.tres" id="3_tiles"]
+[ext_resource type="PackedScene" path="res://game/player/player.tscn" id="4_player"]
+[ext_resource type="Script" path="res://game/camera/level_camera.gd" id="5_camera"]
+[ext_resource type="Script" path="res://game/input/player_intent.gd" id="6_intent"]
+[ext_resource type="Script" path="res://game/level/terrain_body.gd" id="7_terrain"]
+
+[sub_resource type="RectangleShape2D" id="ground_placeholder"]
+
+[node name="Level" type="Node2D"]
+editor_description = "The template for every level: tools/build/build_levels.gd copies it and fills the tiles and entities from tools/levels/*.txt."
+script = ExtResource("1_level")
+
+[node name="Background" parent="." instance=ExtResource("2_bg")]
+
+[node name="Decor" type="TileMapLayer" parent="."]
+tile_set = ExtResource("3_tiles")
+collision_enabled = false
+
+[node name="Terrain" type="TileMapLayer" parent="."]
+editor_description = "Drawn with the Ground and Platform terrains. Its own collision is off: TerrainBody builds the level's collision from these cells."
+tile_set = ExtResource("3_tiles")
+collision_enabled = false
+
+[node name="TerrainBody" type="StaticBody2D" parent="."]
+collision_mask = 0
+script = ExtResource("7_terrain")
+
+[node name="Ground" type="CollisionShape2D" parent="TerrainBody"]
+editor_description = "A placeholder: TerrainBody replaces its shape with the outline of the Terrain tiles when the level loads."
+shape = SubResource("ground_placeholder")
+
+[node name="Entities" type="Node2D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("4_player")]
+
+[node name="Camera" type="Camera2D" parent="."]
+process_callback = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_left_margin = 0.1
+drag_right_margin = 0.1
+drag_top_margin = 0.25
+drag_bottom_margin = 0.1
+script = ExtResource("5_camera")
+
+[node name="Intent" type="Node" parent="."]
+script = ExtResource("6_intent")

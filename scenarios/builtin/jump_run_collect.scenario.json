@@ -1,0 +1,111 @@
+{
+	"schema_version": 1,
+	"uuid": "57dea86b-7273-5291-8dde-ac13deebfcfb",
+	"name": "Run and jump for gems",
+	"description": "Run to the first step, jump onto it, then hop for the raised gems: six gems.",
+	"tags": [
+		"gemleap",
+		"jump",
+		"collect"
+	],
+	"origin": "builtin",
+	"source_uuid": "",
+	"created_utc": "2000-01-01 00:00:00",
+	"modified_utc": "2000-01-01 00:00:00",
+	"runner_version": 1,
+	"stage": {
+		"preset": "gemleap_level",
+		"options": {
+			"level": 1
+		}
+	},
+	"clock": {
+		"base_physics_ticks": 60,
+		"gameplay_scale": 1.0,
+		"preserve_precision": true
+	},
+	"seed": 1,
+	"limits": {
+		"max_duration_s": 14.23,
+		"pre_roll_s": 0.1,
+		"post_roll_s": 0.2
+	},
+	"loadout": {},
+	"input_policy": {},
+	"actors": [
+		{
+			"id": "player",
+			"role": "player",
+			"actor_kind": "player",
+			"team": "player",
+			"behavior": "scripted",
+			"transform": {
+				"position": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"yaw_deg": 0.0
+			}
+		}
+	],
+	"tracks": [
+		{
+			"actor": "player",
+			"blocks": [
+				{
+					"kind": "set_axis",
+					"channel": "move",
+					"vector": [
+						1.0,
+						0.0
+					],
+					"id": "b1"
+				},
+				{
+					"kind": "wait",
+					"duration_s": 1.8,
+					"id": "b2"
+				},
+				{
+					"kind": "hold",
+					"channel": "jump",
+					"duration_s": 0.23,
+					"id": "b3"
+				},
+				{
+					"kind": "wait",
+					"duration_s": 0.5,
+					"id": "b4"
+				},
+				{
+					"kind": "hold",
+					"channel": "jump",
+					"duration_s": 0.4,
+					"id": "b5"
+				},
+				{
+					"kind": "wait",
+					"duration_s": 1.0,
+					"id": "b6"
+				},
+				{
+					"kind": "set_axis",
+					"channel": "move",
+					"vector": [
+						0.0,
+						0.0
+					],
+					"id": "b7"
+				},
+				{
+					"kind": "wait",
+					"duration_s": 0.3,
+					"id": "b8"
+				}
+			]
+		}
+	],
+	"cameras": {},
+	"expectations": []
+}

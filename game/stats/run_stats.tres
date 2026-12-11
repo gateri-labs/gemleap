@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="GateriStatTable" format=3 uid="uid://cy58fbcxjsqwm"]
+
+[ext_resource type="Script" uid="uid://cjhe7ssvp28kw" path="res://addons/gateri_stats/stats/GateriStatTable.gd" id="1_table"]
+[ext_resource type="Script" uid="uid://08h18dx5mb5v" path="res://addons/gateri_stats/stats/GateriStatRow.gd" id="2_row"]
+
+[sub_resource type="Resource" id="time"]
+script = ExtResource("2_row")
+id = &"time"
+
+[sub_resource type="Resource" id="gems"]
+script = ExtResource("2_row")
+id = &"gems"
+
+[sub_resource type="Resource" id="deaths"]
+script = ExtResource("2_row")
+id = &"deaths"
+
+[sub_resource type="Resource" id="jumps"]
+script = ExtResource("2_row")
+id = &"jumps"
+
+[resource]
+script = ExtResource("1_table")
+rows = Array[ExtResource("2_row")]([SubResource("time"), SubResource("gems"), SubResource("deaths"), SubResource("jumps")])

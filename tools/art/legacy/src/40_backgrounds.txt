@@ -1,0 +1,41 @@
+// Parallax layers, 320x180 each. Clouds stay out of the HUD strip (rows 0 to 15) and the title band (rows 28 to 62). The ridges repeat seamlessly, so Parallax2D can tile them sideways.
+map pine
+....t....
+...ttt...
+...tgt...
+..ttttt..
+..tgttt..
+.ttttgtt.
+.tgttttt.
+ttttttgtt
+tttgttttt
+.ttttttt.
+....t....
+....t....
+
+map cloud
+..........cccc..........
+.....ccccccccccc........
+...ccccccccccccccc......
+.ccccccccccccccccccccc..
+cccccccccccccccccccccccc
+acccccccccccccccccccccca
+.aaaaaaaccccccccaaaaaaa.
+....aaaaaaaaaaaaaaaa....
+
+map cloud_small
+....cccc....
+..cccccccc..
+cccccccccccc
+aacccccccaaa
+..aaaaaaaa..
+
+sky bg_sky 320 180 s:60,a:70,c:50
+ridge bg_far 320 180 7 92 22 m a
+ridge bg_near 320 180 11 62 12 t g pine 9
+frame bg_clouds canvas:320x180 +cloud@16,17 +cloud_small@110,23 +cloud@196,18 +cloud_small@276,66 +cloud_small@66,68
+
+sheet res://art/bg_sky.png 320 180 1 bg_sky
+sheet res://art/bg_far.png 320 180 1 bg_far
+sheet res://art/bg_near.png 320 180 1 bg_near
+sheet res://art/bg_clouds.png 320 180 1 bg_clouds

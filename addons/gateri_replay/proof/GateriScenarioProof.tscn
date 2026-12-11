@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/gateri_replay/proof/GateriScenarioProof.gd" id="1_m1y8f"]
+
+[node name="GateriScenarioProof" type="Node" unique_id=796519848 node_paths=PackedStringArray("game_viewport")]
+editor_description = "A headless proof of one scenario on the game's host scene (gateri_replay/host_scene). The host and the runner are added at run time: the host scene is the project's, and the runner is a node every caller adds."
+script = ExtResource("1_m1y8f")
+game_viewport = NodePath("GameViewport")
+
+[node name="GameViewport" type="SubViewport" parent="." unique_id=448329380]
+editor_description = "The gameplay viewport. Its size is the host's viewport_size() and its world_3d an explicit World3D the proof sets before bind(), so the host can renew it; never own_world_3d."
+render_target_update_mode = 4

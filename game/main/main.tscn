@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/main/main.gd" id="1_main"]
+[ext_resource type="Resource" path="res://game/levels/levels.tres" id="2_catalog"]
+[ext_resource type="PackedScene" path="res://game/ui/hud.tscn" id="3_hud"]
+[ext_resource type="PackedScene" path="res://game/ui/title_screen.tscn" id="4_title"]
+[ext_resource type="PackedScene" path="res://game/ui/pause_menu.tscn" id="5_pause"]
+[ext_resource type="PackedScene" path="res://game/ui/complete_card.tscn" id="6_card"]
+[ext_resource type="Resource" path="res://game/stats/run_stats.tres" id="7_stats"]
+[ext_resource type="Script" path="res://game/audio/sound_board.gd" id="8_board"]
+[ext_resource type="Resource" path="res://game/audio/sounds.tres" id="9_bank"]
+[ext_resource type="AudioStream" path="res://audio/music/bed.wav" id="10_music"]
+
+[node name="Main" type="Node"]
+process_mode = 3
+script = ExtResource("1_main")
+catalog = ExtResource("2_catalog")
+run_stats = ExtResource("7_stats")
+
+[node name="World" type="Node2D" parent="."]
+process_mode = 1
+
+[node name="Hud" parent="." instance=ExtResource("3_hud")]
+visible = false
+
+[node name="Title" parent="." instance=ExtResource("4_title")]
+visible = false
+
+[node name="Pause" parent="." instance=ExtResource("5_pause")]
+visible = false
+
+[node name="Complete" parent="." instance=ExtResource("6_card")]
+visible = false
+
+[node name="Sound" type="Node" parent="."]
+script = ExtResource("8_board")
+bank = ExtResource("9_bank")
+music = ExtResource("10_music")

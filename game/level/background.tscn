@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://art/bg_sky.png" id="1_sky"]
+[ext_resource type="Texture2D" path="res://art/bg_clouds.png" id="2_clouds"]
+[ext_resource type="Texture2D" path="res://art/bg_far.png" id="3_far"]
+[ext_resource type="Texture2D" path="res://art/bg_near.png" id="4_near"]
+
+[node name="Background" type="Node2D"]
+editor_description = "Each layer is one screen wide and repeats sideways. Vertical scroll is off, so the horizon stays put when the camera climbs."
+
+[node name="Sky" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0, 0)
+
+[node name="Sprite" type="Sprite2D" parent="Sky"]
+texture = ExtResource("1_sky")
+centered = false
+
+[node name="Clouds" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.1, 0)
+repeat_size = Vector2(320, 0)
+autoscroll = Vector2(-3, 0)
+
+[node name="Sprite" type="Sprite2D" parent="Clouds"]
+texture = ExtResource("2_clouds")
+centered = false
+
+[node name="Far" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.2, 0)
+repeat_size = Vector2(320, 0)
+
+[node name="Sprite" type="Sprite2D" parent="Far"]
+texture = ExtResource("3_far")
+centered = false
+
+[node name="Near" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.45, 0)
+repeat_size = Vector2(320, 0)
+
+[node name="Sprite" type="Sprite2D" parent="Near"]
+texture = ExtResource("4_near")
+centered = false

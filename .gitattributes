@@ -1,0 +1,10 @@
+# The itch download is `git archive` of the release tag: the whole project, without the page copy.
+/.gitattributes export-ignore
+/docs/ITCH.md export-ignore
+/dev-notes export-ignore
+/.release-exclude export-ignore
+/AGENTS.md export-ignore
+/addons/godot_mcp export-ignore
+/tools/mcp export-ignore
+/tools/mcp-editor.sh export-ignore
+/.github export-ignore

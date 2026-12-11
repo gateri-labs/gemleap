@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/goal/goal.gd" id="1_goal"]
+[ext_resource type="SpriteFrames" path="res://game/goal/goal_frames.tres" id="2_frames"]
+
+[sub_resource type="RectangleShape2D" id="goal_shape"]
+size = Vector2(14, 22)
+
+[node name="Goal" type="Area2D"]
+collision_layer = 32
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_goal")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(0, -12)
+shape = SubResource("goal_shape")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_frames")
+animation = &"spin"
+autoplay = "spin"
+offset = Vector2(0, -16)

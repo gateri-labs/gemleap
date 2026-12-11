@@ -1,0 +1,26 @@
+// Nine-patch boxes for the UI theme (a 4 pixel margin on every side) and the window icon.
+map ui_panel
+.kkkkkkkkkkkkkk.
+kmmmmmmmmmmmmmmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kmvvvvvvvvvvvvmk
+kkmmmmmmmmmmmmkk
+.kkkkkkkkkkkkkk.
+
+frame ui_button ui_panel swap:mv,vk
+frame ui_button_focus ui_panel swap:mc,vp
+
+sheet res://art/ui_panel.png 16 16 1 ui_panel
+sheet res://art/ui_button.png 16 16 1 ui_button
+sheet res://art/ui_button_focus.png 16 16 1 ui_button_focus
+sheet res://art/icon.png 16 16 1 gem0

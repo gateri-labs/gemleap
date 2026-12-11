@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/hazards/hazard.gd" id="1_hazard"]
+[ext_resource type="Texture2D" path="res://art/spikes.png" id="2_tex"]
+
+[sub_resource type="RectangleShape2D" id="spike_shape"]
+size = Vector2(12, 5)
+
+[node name="Spikes" type="Area2D"]
+collision_layer = 16
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_hazard")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+editor_description = "Lower and narrower than the art, so brushing the tips is forgiven."
+position = Vector2(0, -2.5)
+shape = SubResource("spike_shape")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_tex")
+offset = Vector2(0, -8)

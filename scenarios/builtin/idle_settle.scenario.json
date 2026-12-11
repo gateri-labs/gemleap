@@ -1,0 +1,65 @@
+{
+	"schema_version": 1,
+	"uuid": "cb2f5068-eaa8-5744-8261-1eab5ccd2d52",
+	"name": "Idle settle",
+	"description": "The player stands still on the first level's floor.",
+	"tags": [
+		"gemleap",
+		"movement"
+	],
+	"origin": "builtin",
+	"source_uuid": "",
+	"created_utc": "2000-01-01 00:00:00",
+	"modified_utc": "2000-01-01 00:00:00",
+	"runner_version": 1,
+	"stage": {
+		"preset": "gemleap_level",
+		"options": {
+			"level": 1
+		}
+	},
+	"clock": {
+		"base_physics_ticks": 60,
+		"gameplay_scale": 1.0,
+		"preserve_precision": true
+	},
+	"seed": 1,
+	"limits": {
+		"max_duration_s": 11.5,
+		"pre_roll_s": 0.1,
+		"post_roll_s": 0.2
+	},
+	"loadout": {},
+	"input_policy": {},
+	"actors": [
+		{
+			"id": "player",
+			"role": "player",
+			"actor_kind": "player",
+			"team": "player",
+			"behavior": "scripted",
+			"transform": {
+				"position": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"yaw_deg": 0.0
+			}
+		}
+	],
+	"tracks": [
+		{
+			"actor": "player",
+			"blocks": [
+				{
+					"kind": "wait",
+					"duration_s": 1.5,
+					"id": "b1"
+				}
+			]
+		}
+	],
+	"cameras": {},
+	"expectations": []
+}

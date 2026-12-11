@@ -1,0 +1,37 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d33ko1f1gfsff"]
+
+[ext_resource type="Texture2D" uid="uid://d0lpeh8rgn1jj" path="res://art/checkpoint.png" id="1_rhd45"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4xdsf"]
+atlas = ExtResource("1_rhd45")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s08vd"]
+atlas = ExtResource("1_rhd45")
+region = Rect2(16, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n72mw"]
+atlas = ExtResource("1_rhd45")
+region = Rect2(32, 0, 16, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4xdsf")
+}],
+"loop": 0,
+"name": &"idle",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s08vd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n72mw")
+}],
+"loop": 1,
+"name": &"wave",
+"speed": 5.0
+}]

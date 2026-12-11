@@ -1,0 +1,71 @@
+{
+	"schema_version": 1,
+	"uuid": "27315c58-3d67-58b4-94f6-bf291d3df38f",
+	"name": "Full jump",
+	"description": "Hold jump from the first tick through the whole rise.",
+	"tags": [
+		"gemleap",
+		"jump"
+	],
+	"origin": "builtin",
+	"source_uuid": "",
+	"created_utc": "2000-01-01 00:00:00",
+	"modified_utc": "2000-01-01 00:00:00",
+	"runner_version": 1,
+	"stage": {
+		"preset": "gemleap_level",
+		"options": {
+			"level": 1
+		}
+	},
+	"clock": {
+		"base_physics_ticks": 60,
+		"gameplay_scale": 1.0,
+		"preserve_precision": true
+	},
+	"seed": 1,
+	"limits": {
+		"max_duration_s": 11.5,
+		"pre_roll_s": 0.0,
+		"post_roll_s": 0.2
+	},
+	"loadout": {},
+	"input_policy": {},
+	"actors": [
+		{
+			"id": "player",
+			"role": "player",
+			"actor_kind": "player",
+			"team": "player",
+			"behavior": "scripted",
+			"transform": {
+				"position": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"yaw_deg": 0.0
+			}
+		}
+	],
+	"tracks": [
+		{
+			"actor": "player",
+			"blocks": [
+				{
+					"kind": "hold",
+					"channel": "jump",
+					"duration_s": 0.5,
+					"id": "b1"
+				},
+				{
+					"kind": "wait",
+					"duration_s": 1.0,
+					"id": "b2"
+				}
+			]
+		}
+	],
+	"cameras": {},
+	"expectations": []
+}
